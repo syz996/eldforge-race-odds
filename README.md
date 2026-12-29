@@ -49,9 +49,21 @@ Free rerolls: 3 per day from the daily bounty (Lion Brando, Hearthvale guild hal
 
 ## Links
 
+## Eldforge pages
+
 - [All 13 Eldforge race odds](https://fayrealm.com/eldforge/races/)
 - [Eldforge reroll calculator](https://fayrealm.com/eldforge/reroll-calculator/)
 - [Eldforge codes — dated reports](https://fayrealm.com/eldforge/codes/)
+
+## Eleons pages
+
+Eleons (Roblox) went into beta on 22 December 2026. The Eleon-Pedia has 139 entries and the type chart has 17 types.
+
+- [Eleons Roblox guide](https://fayrealm.com/eleons/)
+- [Eleons starters](https://fayrealm.com/eleons/starters/)
+- [Eleon-Pedia](https://fayrealm.com/eleons/pedia/)
+- [Eleons type chart](https://fayrealm.com/eleons/type-chart/)
+- [Eleons codes — reports only](https://fayrealm.com/eleons/codes/)
 
 ## License
 
