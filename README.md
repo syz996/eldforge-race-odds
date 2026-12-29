@@ -47,8 +47,6 @@ Free rerolls: 3 per day from the daily bounty (Lion Brando, Hearthvale guild hal
 - `data/races.json` — 13 race weights and rarity bands
 - `data/rerolls.json` — milestones, 50% / 90% marks, formula
 
-## Links
-
 ## Eldforge pages
 
 - [All 13 Eldforge race odds](https://fayrealm.com/eldforge/races/)
