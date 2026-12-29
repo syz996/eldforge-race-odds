@@ -1,0 +1,34 @@
+{
+  "formula": "P(at least one hit in n tries) = 1 - (1 - p)^n",
+  "page": "https://fayrealm.com/eldforge/reroll-calculator/",
+  "checked": "2026-12-03",
+  "oneNamedLegendary": {
+    "p": 0.01,
+    "rerollsTo50": 69,
+    "rerollsTo90": 230,
+    "milestones": [
+      { "rerolls": 10, "chance": 9.6 },
+      { "rerolls": 12, "chance": 11.4 },
+      { "rerolls": 20, "chance": 18.2 },
+      { "rerolls": 50, "chance": 39.5 },
+      { "rerolls": 69, "chance": 50.0 },
+      { "rerolls": 230, "chance": 90.0 }
+    ]
+  },
+  "eitherLegendary": {
+    "p": 0.02,
+    "rerollsTo50": 35,
+    "rerollsTo90": 114,
+    "milestones": [
+      { "rerolls": 10, "chance": 18.3 },
+      { "rerolls": 12, "chance": 21.5 },
+      { "rerolls": 20, "chance": 33.2 },
+      { "rerolls": 35, "chance": 50.7 },
+      { "rerolls": 114, "chance": 90.0 }
+    ]
+  },
+  "freeRerolls": {
+    "dailyBounty": 3,
+    "note": "One per account every 24 hours, from Lion Brando in the Hearthvale guild hall."
+  }
+}

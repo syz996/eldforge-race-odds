@@ -1,0 +1,35 @@
+{
+  "game": "Eldforge",
+  "platform": "Roblox",
+  "universeId": 9256885673,
+  "page": "https://fayrealm.com/eldforge/races/",
+  "checked": "2026-12-03",
+  "sources": [
+    "Eldforge Trello, Races list",
+    "Gamezebo race guide",
+    "Fandom wiki (eldforge-official.fandom.com)"
+  ],
+  "note": "Weights sum to exactly 100%. eldforge.wiki prints 1.03% for Angel and Demon; rounded to 1.0 here so the table sums to 100%.",
+  "rarityBands": [
+    { "rarity": "Common", "percent": 69.1 },
+    { "rarity": "Uncommon", "percent": 14.4 },
+    { "rarity": "Rare", "percent": 9.3 },
+    { "rarity": "Epic", "percent": 5.2 },
+    { "rarity": "Legendary", "percent": 2.0 }
+  ],
+  "races": [
+    { "name": "Human", "rarity": "Common", "percent": 20.6, "oneIn": 5 },
+    { "name": "Orc", "rarity": "Common", "percent": 13.4, "oneIn": 7 },
+    { "name": "Elf", "rarity": "Common", "percent": 12.4, "oneIn": 8 },
+    { "name": "Goblin", "rarity": "Common", "percent": 12.4, "oneIn": 8 },
+    { "name": "Zombie", "rarity": "Common", "percent": 10.3, "oneIn": 10 },
+    { "name": "Undead", "rarity": "Uncommon", "percent": 8.2, "oneIn": 12 },
+    { "name": "Beastkin", "rarity": "Uncommon", "percent": 6.2, "oneIn": 16 },
+    { "name": "Slime", "rarity": "Rare", "percent": 5.2, "oneIn": 19 },
+    { "name": "Fairy", "rarity": "Rare", "percent": 4.1, "oneIn": 24 },
+    { "name": "Dragonborn", "rarity": "Epic", "percent": 3.1, "oneIn": 32 },
+    { "name": "Vampire", "rarity": "Epic", "percent": 2.1, "oneIn": 48 },
+    { "name": "Angel", "rarity": "Legendary", "percent": 1.0, "oneIn": 100 },
+    { "name": "Demon", "rarity": "Legendary", "percent": 1.0, "oneIn": 100 }
+  ]
+}
